@@ -1,4 +1,4 @@
-Muhammad, let’s do this properly — like a full beginner‑friendly masterclass.  
+like a full beginner‑friendly masterclass.  
 I’ll walk you from **zero → fully load‑balanced Docker microservices cluster**, exactly the way you built it.  
 Clear, structured, step‑by‑step, no assumptions, no shortcuts.
 
@@ -385,3 +385,4 @@ You now understand:
 ✅ Scaling  
 ✅ Load testing  
 ✅ Performance analysis  
+
